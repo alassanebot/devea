@@ -1,0 +1,16 @@
+# Système
+.DS_Store
+Thumbs.db
+
+# Éditeurs
+.vscode/
+.idea/
+
+# Dépendances et journaux (au cas où le projet évolue)
+node_modules/
+*.log
+
+# Secrets : ne jamais versionner
+.env
+.env.*
+credentials.json
